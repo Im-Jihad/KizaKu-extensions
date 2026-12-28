@@ -84,6 +84,15 @@
       "baseUrl": "https://cocomic.co"
     },
     {
+      "id": "em_mangablaze",
+      "class": "Bot_EmMangablaze",
+      "fqcn": "com.kizaku.extensions.bot.Bot_EmMangablaze",
+      "category": "Manga",
+      "flavor": "MADARA",
+      "source": "keiyoushi",
+      "baseUrl": "https://mangablaze.com"
+    },
+    {
       "id": "em_madarascans",
       "class": "Bot_EmMadarascans",
       "fqcn": "com.kizaku.extensions.bot.Bot_EmMadarascans",
@@ -91,15 +100,6 @@
       "flavor": "MADARA",
       "source": "keiyoushi",
       "baseUrl": "https://madarascans.net"
-    },
-    {
-      "id": "em_mangadistrict",
-      "class": "Bot_EmMangadistrict",
-      "fqcn": "com.kizaku.extensions.bot.Bot_EmMangadistrict",
-      "category": "Manga",
-      "flavor": "MADARA",
-      "source": "keiyoushi",
-      "baseUrl": "https://mangadistrict.com"
     },
     {
       "id": "em_linkmanga",
@@ -111,6 +111,15 @@
       "baseUrl": "https://linkmanga.com"
     },
     {
+      "id": "em_akazascans",
+      "class": "Bot_EmAkazascans",
+      "fqcn": "com.kizaku.extensions.bot.Bot_EmAkazascans",
+      "category": "Manga",
+      "flavor": "THEMESIA",
+      "source": "keiyoushi",
+      "baseUrl": "https://akazascans.org"
+    },
+    {
       "id": "em_evascans",
       "class": "Bot_EmEvascans",
       "fqcn": "com.kizaku.extensions.bot.Bot_EmEvascans",
@@ -118,6 +127,15 @@
       "flavor": "THEMESIA",
       "source": "keiyoushi",
       "baseUrl": "https://evascans.net"
+    },
+    {
+      "id": "em_mangadistrict",
+      "class": "Bot_EmMangadistrict",
+      "fqcn": "com.kizaku.extensions.bot.Bot_EmMangadistrict",
+      "category": "Manga",
+      "flavor": "MADARA",
+      "source": "keiyoushi",
+      "baseUrl": "https://mangadistrict.com"
     },
     {
       "id": "em_asterscans",
@@ -136,15 +154,6 @@
       "flavor": "MADARA",
       "source": "keiyoushi",
       "baseUrl": "https://mangadass.com"
-    },
-    {
-      "id": "em_akazascans",
-      "class": "Bot_EmAkazascans",
-      "fqcn": "com.kizaku.extensions.bot.Bot_EmAkazascans",
-      "category": "Manga",
-      "flavor": "THEMESIA",
-      "source": "keiyoushi",
-      "baseUrl": "https://akazascans.org"
     },
     {
       "id": "em_manhuausunoriginal",
@@ -174,15 +183,6 @@
       "baseUrl": "https://kissmanga.in"
     },
     {
-      "id": "em_gourmetscans",
-      "class": "Bot_EmGourmetscans",
-      "fqcn": "com.kizaku.extensions.bot.Bot_EmGourmetscans",
-      "category": "Manga",
-      "flavor": "MADARA",
-      "source": "keiyoushi",
-      "baseUrl": "https://gourmetsupremacy.com"
-    },
-    {
       "id": "em_kunmangaonline",
       "class": "Bot_EmKunmangaonline",
       "fqcn": "com.kizaku.extensions.bot.Bot_EmKunmangaonline",
@@ -190,6 +190,15 @@
       "flavor": "MADARA",
       "source": "keiyoushi",
       "baseUrl": "https://www.kunmanga.online"
+    },
+    {
+      "id": "em_gourmetscans",
+      "class": "Bot_EmGourmetscans",
+      "fqcn": "com.kizaku.extensions.bot.Bot_EmGourmetscans",
+      "category": "Manga",
+      "flavor": "MADARA",
+      "source": "keiyoushi",
+      "baseUrl": "https://gourmetsupremacy.com"
     },
     {
       "id": "em_madaradex",
@@ -361,15 +370,6 @@
       "flavor": "MADARA",
       "source": "keiyoushi",
       "baseUrl": "https://mangasushi.org"
-    },
-    {
-      "id": "em_lovesjanescans",
-      "class": "Bot_EmLovesjanescans",
-      "fqcn": "com.kizaku.extensions.bot.Bot_EmLovesjanescans",
-      "category": "Manga",
-      "flavor": "MADARA",
-      "source": "keiyoushi",
-      "baseUrl": "https://lovesjane.site"
     },
     {
       "id": "em_decadencescans",
