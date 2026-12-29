@@ -15,7 +15,7 @@
       ],
       "entryClass": "com.kizaku.extensions.MangaFireZakuProvider",
       "packageUrl": "dist/mangafire.zaku",
-      "sha256": "e8d5280d2aaa607f4a1dd8f23d1bc155649231abafc9466cfc1e26f80e90f28d",
+      "sha256": "ba2ced46d3fc9b2a8813990f632d4963dcc00b1d8513026c4e4b62e1bbe9b928",
       "fileSize": 13131,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -40,7 +40,7 @@
       ],
       "entryClass": "com.kizaku.extensions.AnimePaheZakuProvider",
       "packageUrl": "dist/animepahe.zaku",
-      "sha256": "f47f5ea2655ab941c096df5ec294e0ecc47afb4cb36955f16d93505723127f4b",
+      "sha256": "9ff24d4790288407669738a1a2fcd9fee9a9177ddf38441a5492172aa5adb9b6",
       "fileSize": 17040,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -65,8 +65,8 @@
       ],
       "entryClass": "com.kizaku.extensions.BlakiteZakuProvider",
       "packageUrl": "dist/blakitecine.zaku",
-      "sha256": "b98552a1fc2be8e04b35006cd5e1759e679453625467fa52bd240a7914f7a105",
-      "fileSize": 13041,
+      "sha256": "a06f2abc673707221c449182245c4200157e1b64a58efb1f9fe81f2351b4d37a",
+      "fileSize": 13042,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "icons/blakite.png",
@@ -88,7 +88,7 @@
       ],
       "entryClass": "com.kizaku.extensions.RoyalRoadZakuProvider",
       "packageUrl": "dist/royalroad.zaku",
-      "sha256": "52ff41cf69ba709a18b0ed1035a1eeb5daf7fedc94de5fd8fe5276bcaf3f6603",
+      "sha256": "d1d4e96de9adf58f4ae132cd11d11b64cd90e959d1ffdf52d016b7bfd1d896b7",
       "fileSize": 11717,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -113,7 +113,7 @@
       ],
       "entryClass": "com.kizaku.extensions.BilibiliZakuProvider",
       "packageUrl": "dist/bilibili.zaku",
-      "sha256": "adf0ca65af1fd895c5500ff604faad83254dc1c4d13396410bc3f1399dc18c29",
+      "sha256": "d731ac605919bb465955116fcc71ca2aac5afd3ef7578549e5a6879ae9ea11e5",
       "fileSize": 17644,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -136,8 +136,8 @@
       ],
       "entryClass": "com.kizaku.extensions.FreeWebNovelZakuProvider",
       "packageUrl": "dist/freewebnovel.zaku",
-      "sha256": "e13cdd781e5da37b14e223fc191931a02363acbde8cb9e22da2f5630013c7b3f",
-      "fileSize": 12769,
+      "sha256": "d2aa26546f340975f00f944c51c30ed030cad5505c691857a8cd5d61aa5ce5ac",
+      "fileSize": 12770,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://static.everythingmoe.com/icons/freewebnovel.png",
@@ -159,7 +159,7 @@
       ],
       "entryClass": "com.kizaku.extensions.NovelBinZakuProvider",
       "packageUrl": "dist/novelbin.zaku",
-      "sha256": "f2f9ac86595a5ada898389e2ed83fb186a654639978e44c1941b5e07726ec077",
+      "sha256": "f174b7084f8eb205aa33c11a9e990d0f22960f98ad55d1122449893a081fab4e",
       "fileSize": 12843,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -183,7 +183,7 @@
       ],
       "entryClass": "com.kizaku.extensions.AnimeXinZakuProvider",
       "packageUrl": "dist/animexin.zaku",
-      "sha256": "075d0170677e8485181a33d7b845bf5f4cf691c8efd0294210be924e35e22d07",
+      "sha256": "6d0a3fdaa81d7450407783deeaee430a4ddb29f78d4136b669cbded5cb1ea746",
       "fileSize": 16950,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -207,8 +207,8 @@
       ],
       "entryClass": "com.kizaku.extensions.DonghuaStreamZakuProvider",
       "packageUrl": "dist/donghuastream.zaku",
-      "sha256": "e75bc54329bcdac5dffab2187b59d2e30335877d2902a631d30585d3b53a5894",
-      "fileSize": 16988,
+      "sha256": "bbd00b47672b9344f1690661e92bb91457c1772c2b9e775f60e59e3805168ad0",
+      "fileSize": 16989,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://static.everythingmoe.com/icons/donghuastream.png",
@@ -232,8 +232,8 @@
       ],
       "entryClass": "com.kizaku.extensions.YouTubeAnimeZakuProvider",
       "packageUrl": "dist/youtubeanime.zaku",
-      "sha256": "14d481917d232ba805bb5acaca2609d1963984583e021986ecf0113434dbc6ef",
-      "fileSize": 19744,
+      "sha256": "3ed3c761388d5f90cefb389a072622a635bceb07fa2dcb82b0d1b94cb7648cce",
+      "fileSize": 19745,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://static.everythingmoe.com/icons/yt.png",
@@ -255,7 +255,7 @@
       ],
       "entryClass": "com.kizaku.extensions.MangaKatanaZakuProvider",
       "packageUrl": "dist/mangakatana.zaku",
-      "sha256": "7df8b6489d92abd9e158e52e9c8e1a95f5efa844f006626db449573940f3e12b",
+      "sha256": "187bf2ad8392e38f14151c774ffded1f362d48f9c48f3b9733899ed9d7f33451",
       "fileSize": 12095,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -280,7 +280,7 @@
       ],
       "entryClass": "com.kizaku.extensions.AnimeKaiZakuProvider",
       "packageUrl": "dist/animekai.zaku",
-      "sha256": "fac428fd6cfcf106e67f63f190586a73ac08d02f87ca315dfb79eef41af8a7c0",
+      "sha256": "bf66a3fc0b611263322c6d7f3f7d3d021135c6ad99f906426a2293e2c50c6423",
       "fileSize": 16497,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -305,8 +305,8 @@
       ],
       "entryClass": "com.kizaku.extensions.HiAnimeZakuProvider",
       "packageUrl": "dist/hianime.zaku",
-      "sha256": "aa6e4e52e70021eafd731404782ede1b0650d99f0eb96de23f8e50913bb5a6ba",
-      "fileSize": 22258,
+      "sha256": "b714f765869e0272af3e83df513cd5fe379eb9a9b4af8b1a4b5f3a28860e2334",
+      "fileSize": 22259,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "icons/hianime.png",
@@ -330,8 +330,8 @@
       ],
       "entryClass": "com.kizaku.extensions.ReAnimeZakuProvider",
       "packageUrl": "dist/reanime.zaku",
-      "sha256": "cdb4bb65c3e931248d221df016c0edb68f296938d3c72fbe2559862f477d347c",
-      "fileSize": 31746,
+      "sha256": "18d03b49a8ec31c3ae5e76a7bd789e3dbaf3d3387a3bfc5fe63a790478fc7e55",
+      "fileSize": 31747,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "icons/reanime.png",
@@ -353,8 +353,8 @@
       ],
       "entryClass": "com.kizaku.extensions.WebNovelZakuProvider",
       "packageUrl": "dist/webnovel.zaku",
-      "sha256": "baeeeb79328d9631fd82a92d092cdef48aa285a81b1c3e81fca1456cb458b3a4",
-      "fileSize": 11967,
+      "sha256": "e0764be07ec3b39a69636ce76a2b5a975e3588350e38a5dcb248966795c47bc8",
+      "fileSize": 11966,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://m.webnovel.com/favicon.ico",
@@ -378,7 +378,7 @@
       ],
       "entryClass": "com.kizaku.extensions.MovieLinkBdZakuProvider",
       "packageUrl": "dist/movielinkbd.zaku",
-      "sha256": "9f60cbf23a5b3ea4d718712cd981c053bd017e0cd2e818229e713525f23a2c39",
+      "sha256": "2c0a66f6f72221917bd0a04b7619e0aa9173277027e10dca7250c0dfe6bb73a0",
       "fileSize": 13285,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -403,8 +403,8 @@
       ],
       "entryClass": "com.kizaku.extensions.AnimeDekhoZakuProvider",
       "packageUrl": "dist/animedekho.zaku",
-      "sha256": "263d0bbccb8b1cb125e97e1b8785a3de8cf3a013065a475cf090e5f123bb6d1f",
-      "fileSize": 20067,
+      "sha256": "8a983e05938066c952fd385680ae733abe10c6fcf18ae68fbaccd1ab8ba97930",
+      "fileSize": 20066,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "icons/animedekho.png",
@@ -428,7 +428,7 @@
       ],
       "entryClass": "com.kizaku.extensions.AnimeHeavenZakuProvider",
       "packageUrl": "dist/animeheaven.zaku",
-      "sha256": "766d28f25c481e55987d1cce91e34a7864a88b7c657c6c20cea4cf1cab6ffc0c",
+      "sha256": "a6add32bc669ac5639f1ce899fc7c2be38a52cb0920e206c67fc16215fc7335a",
       "fileSize": 11501,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -453,7 +453,7 @@
       ],
       "entryClass": "com.kizaku.extensions.AniPmZakuProvider",
       "packageUrl": "dist/anipm.zaku",
-      "sha256": "bbeab7bf23e52399f8f1f9de3d8944f4f7bc3a35e917754ad22df7d30cc8c2d5",
+      "sha256": "c9b1ab10d8a3cced2ce4cf7345b09ae01e10a8c7fff52dd5d14ab20d157dc2f1",
       "fileSize": 17102,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
@@ -478,8 +478,8 @@
       ],
       "entryClass": "com.kizaku.extensions.VegasMoviesZakuProvider",
       "packageUrl": "dist/vegasmovies.zaku",
-      "sha256": "a9149976bf1a1c4588ca94ec0fc0034cf93b79b6fcdaab0b5a2a4dab0a697190",
-      "fileSize": 14292,
+      "sha256": "e0e0df03b8809efc1cf81f3bde1cc5816958e6796ea3d03ace07e68ede469eec",
+      "fileSize": 14290,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "icons/vegasmovies.png",
@@ -501,8 +501,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmLikemanga",
       "packageUrl": "dist/em_likemanga.zaku",
-      "sha256": "601dbff59a4cc2cf85ccd5ca6b9807d3ccbad36a1ed8cf79c1cdaa990bd4a4e8",
-      "fileSize": 38316,
+      "sha256": "79a0dc65a1f3894d211d1c296e9c36769c27eb6c49ec3e20676b7a5cf585f0a5",
+      "fileSize": 38611,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://static.everythingmoe.com/icons/likemangaio.png",
@@ -524,8 +524,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmToonily",
       "packageUrl": "dist/em_toonily.zaku",
-      "sha256": "13b8e44541c0fcbe871540d6a4ac67dce1734558b0e6911ac33d7c73a59c7fab",
-      "fileSize": 38311,
+      "sha256": "d1e465ed35ebacc9ace712ad163d9f5c59341e536bb5bd9b05b0b154a5fb1057",
+      "fileSize": 38606,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://static.everythingmoe.com/icons/toonily.png",
@@ -547,11 +547,34 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhwatop",
       "packageUrl": "dist/em_manhwatop.zaku",
-      "sha256": "61c6b02c80487adcd7978df7415df5ffee34d927ea29ca21439534c934de81c6",
-      "fileSize": 38313,
+      "sha256": "cb1380d7dfd7a1baca5b3b64a17ceda200ab003d84134cb462624738d8ec0af1",
+      "fileSize": 38608,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://static.everythingmoe.com/icons/manhwatop.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_webnex",
+      "internalName": "Bot_EmWebnex",
+      "name": "Webnex",
+      "description": "Webnex (EverythingMoe \u2022 MADARA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://webnex.cc",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmWebnex",
+      "packageUrl": "dist/em_webnex.zaku",
+      "sha256": "f7ab9dfb9dfcdc6e2ef97536e58fa01bc25351a1f7f296bd23d20f5a3762e392",
+      "fileSize": 38557,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://static.everythingmoe.com/icons/webnex.png",
         "preferredShape": "squircle"
       }
     },
@@ -570,8 +593,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmAquamanga",
       "packageUrl": "dist/em_aquamanga.zaku",
-      "sha256": "a9d6fe1c032ca49299fd34c8c0cf4042b0d0fe1fd3ab106b6c3b2ef0aa0b34b5",
-      "fileSize": 38347,
+      "sha256": "b3e0f404b45dee8ad7600fa414727ee57425e28e45244ee2fff59b37b739bdf9",
+      "fileSize": 38643,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/aquamanga/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -593,8 +616,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmArenascans",
       "packageUrl": "dist/em_arenascans.zaku",
-      "sha256": "2ca65b2f56a6347486f2322d40b65db3f75ef7bc83ea23aa439bb3834c1655ff",
-      "fileSize": 38358,
+      "sha256": "f1784417ab5b31695cb3d49ae7ac1fb1d63ab55ea2317b96c60d4954a888d3c4",
+      "fileSize": 38652,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/arenascans/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -616,8 +639,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKingofshojo",
       "packageUrl": "dist/em_kingofshojo.zaku",
-      "sha256": "4a2d00d962af3c5937ab402978f1eb4e69e09ef560c045837bba6acd2c89edd7",
-      "fileSize": 38360,
+      "sha256": "f2df1926262c43695701160439f6c733a210d6b92d0528e294391b664aa1d31d",
+      "fileSize": 38657,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kingofshojo/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -639,8 +662,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKensscan",
       "packageUrl": "dist/em_kensscan.zaku",
-      "sha256": "64411059cf1ed5bda2111b60cf07fb773f6c562302b30759fa6fb1d18c2d06df",
-      "fileSize": 38347,
+      "sha256": "69f6bfa78a3fbcb4ef992c9c67f5041b49bc35af20d443e106440d84b0c5100e",
+      "fileSize": 38647,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kensscan/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -662,8 +685,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmCocomic",
       "packageUrl": "dist/em_cocomic.zaku",
-      "sha256": "c6acc76740172a13c84aafe297d6a21bf5023df33524cc3e5998300ad5a6939f",
-      "fileSize": 38347,
+      "sha256": "cb205acc9b59d254bc52b33dd646f20af04ecbb3481e58c34dc9aca9edfaf646",
+      "fileSize": 38642,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/cocomic/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -685,8 +708,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangablaze",
       "packageUrl": "dist/em_mangablaze.zaku",
-      "sha256": "f1459f92ed304f67f576c4c73a7902ee6624be635a3fe04ff9efdd23e167b572",
-      "fileSize": 38304,
+      "sha256": "6e7a8177a52dc7c93daa49fcb58b535a8762d388c9f5fbc848080f2e48a92fee",
+      "fileSize": 38647,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangablaze/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -708,8 +731,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMadarascans",
       "packageUrl": "dist/em_madarascans.zaku",
-      "sha256": "137bddd4410991d9a0ddf2147bd2572fd64cb479afd785126f8654ee62ec328f",
-      "fileSize": 38353,
+      "sha256": "be828096c8c04f638a13d26bc8c6fccffb196da644f2398b298e70a185ece46c",
+      "fileSize": 38650,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/madarascans/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -717,71 +740,25 @@
       }
     },
     {
-      "id": "em_linkmanga",
-      "internalName": "Bot_EmLinkmanga",
-      "name": "LinkManga",
-      "description": "LinkManga (Keiyoushi \u2022 MADARA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "id": "em_manhwatoon",
+      "internalName": "Bot_EmManhwatoon",
+      "name": "Manhwa Toon",
+      "description": "Manhwa Toon (Keiyoushi \u2022 MADARA) live Manga provider \u2014 auto-verified by KizaKu Bot",
       "version": "1.0.0",
       "versionCode": 1,
       "apiVersion": 1,
-      "baseUrl": "https://linkmanga.com",
+      "baseUrl": "https://www.manhwatoon.com",
       "language": "en",
       "categories": [
         "Manga"
       ],
-      "entryClass": "com.kizaku.extensions.bot.Bot_EmLinkmanga",
-      "packageUrl": "dist/em_linkmanga.zaku",
-      "sha256": "c6fe9b85de47b6f96a39a2a129eecdec315f423c9df5ecc77ad53e6f94104a98",
-      "fileSize": 38351,
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmManhwatoon",
+      "packageUrl": "dist/em_manhwatoon.zaku",
+      "sha256": "379f0ef9eb3a0c8b9e3897d0e6caa401541888c50e50a271f8947c5ec8fc6382",
+      "fileSize": 38607,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/linkmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-        "preferredShape": "squircle"
-      }
-    },
-    {
-      "id": "em_akazascans",
-      "internalName": "Bot_EmAkazascans",
-      "name": "Akaza Scans",
-      "description": "Akaza Scans (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "apiVersion": 1,
-      "baseUrl": "https://akazascans.org",
-      "language": "en",
-      "categories": [
-        "Manga"
-      ],
-      "entryClass": "com.kizaku.extensions.bot.Bot_EmAkazascans",
-      "packageUrl": "dist/em_akazascans.zaku",
-      "sha256": "0bf4e7332125a38ded2dbc9daf214e09d8ceb05562295094ce05e93904188d2d",
-      "fileSize": 38355,
-      "developerId": "mdzisan01898-art",
-      "iconMedia": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/akazascans/res/mipmap-xxxhdpi/ic_launcher.png",
-        "preferredShape": "squircle"
-      }
-    },
-    {
-      "id": "em_evascans",
-      "internalName": "Bot_EmEvascans",
-      "name": "Eva Scans",
-      "description": "Eva Scans (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "apiVersion": 1,
-      "baseUrl": "https://evascans.net",
-      "language": "en",
-      "categories": [
-        "Manga"
-      ],
-      "entryClass": "com.kizaku.extensions.bot.Bot_EmEvascans",
-      "packageUrl": "dist/em_evascans.zaku",
-      "sha256": "e7af62d2f34c1f1fc18f5061c41e9e4cac1e94b5245c22c5611067e967e31027",
-      "fileSize": 38354,
-      "developerId": "mdzisan01898-art",
-      "iconMedia": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/evascans/res/mipmap-xxxhdpi/ic_launcher.png",
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhwatoon/res/mipmap-xxxhdpi/ic_launcher.png",
         "preferredShape": "squircle"
       }
     },
@@ -800,8 +777,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangadistrict",
       "packageUrl": "dist/em_mangadistrict.zaku",
-      "sha256": "6274dd740319325ecbab80bdc0d87d17287f9a3e71b7f95f549318b0e4dc4b69",
-      "fileSize": 38356,
+      "sha256": "e2a92e78c5f40c0822d05338217f4b4ac1e689a7a4292e014e1791218fc075ee",
+      "fileSize": 38650,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangadistrict/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -823,11 +800,57 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmAsterscans",
       "packageUrl": "dist/em_asterscans.zaku",
-      "sha256": "6d477bfd3f15c80a068fefc4f9699a96eb93070f7074233eb35524c6e31ce7ef",
-      "fileSize": 38358,
+      "sha256": "4aeacebce6c11fce21f635d2833377925cd51d93f85d26829d7de9de8d0b4478",
+      "fileSize": 38653,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/asterscans/res/mipmap-xxxhdpi/ic_launcher.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_evascans",
+      "internalName": "Bot_EmEvascans",
+      "name": "Eva Scans",
+      "description": "Eva Scans (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://evascans.net",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmEvascans",
+      "packageUrl": "dist/em_evascans.zaku",
+      "sha256": "e6469b9e44a9966e6de6627906623c7f618205b0d3a9e1d22ebb4f076af4c367",
+      "fileSize": 38649,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/evascans/res/mipmap-xxxhdpi/ic_launcher.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_linkmanga",
+      "internalName": "Bot_EmLinkmanga",
+      "name": "LinkManga",
+      "description": "LinkManga (Keiyoushi \u2022 MADARA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://linkmanga.com",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmLinkmanga",
+      "packageUrl": "dist/em_linkmanga.zaku",
+      "sha256": "db633adb4a9cd119389591079ea82e1c5ab4fddd176633c0f1ca65fa1848d4a6",
+      "fileSize": 38644,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/linkmanga/res/mipmap-xxxhdpi/ic_launcher.png",
         "preferredShape": "squircle"
       }
     },
@@ -846,11 +869,34 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangadass",
       "packageUrl": "dist/em_mangadass.zaku",
-      "sha256": "b57b1d6d2e7f555c2187647189cdc164f5ebf883b9790c1959d84331dd3fcb0f",
-      "fileSize": 38351,
+      "sha256": "f0d06e4c60b8c5e01657c977f0909e01bcb5e622dca601f56c551bc567727f83",
+      "fileSize": 38647,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangadass/res/mipmap-xxxhdpi/ic_launcher.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_akazascans",
+      "internalName": "Bot_EmAkazascans",
+      "name": "Akaza Scans",
+      "description": "Akaza Scans (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://akazascans.org",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmAkazascans",
+      "packageUrl": "dist/em_akazascans.zaku",
+      "sha256": "ae07089ecd1e63d9db9369fc2a3ffa954c7fa8ecf6fa26c6ed394701a021be6e",
+      "fileSize": 38651,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/akazascans/res/mipmap-xxxhdpi/ic_launcher.png",
         "preferredShape": "squircle"
       }
     },
@@ -869,8 +915,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhuausunoriginal",
       "packageUrl": "dist/em_manhuausunoriginal.zaku",
-      "sha256": "859f1b536e48633e5c4d8c948c2fc2daa64aacd6f01adbc5ffec7ac55d31ff4c",
-      "fileSize": 38369,
+      "sha256": "504130e1b1086b2337d784b224d8a37ea54fbc202363740985d804f8afe6f5c2",
+      "fileSize": 38665,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhuausunoriginal/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -892,8 +938,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmClanmanhwa",
       "packageUrl": "dist/em_clanmanhwa.zaku",
-      "sha256": "c0d3d614bcacfff3ad0395bd2525240b33388df6db68609273caba64e8471524",
-      "fileSize": 38357,
+      "sha256": "cdf45d0a4f803068bd912ddd0b01b0bb75b4afb8049ca9ab704f1983cd9af6dc",
+      "fileSize": 38652,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/clanmanhwa/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -915,8 +961,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKissmangain",
       "packageUrl": "dist/em_kissmangain.zaku",
-      "sha256": "1904ed939adf4c5330056b7ff44e22b0c94b64429a4cc120fddc8b8cf775edb6",
-      "fileSize": 38351,
+      "sha256": "7736d872f693704daf321b21f88ce2de4f13492579d355e1415db6186422db49",
+      "fileSize": 38647,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kissmangain/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -938,8 +984,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKunmangaonline",
       "packageUrl": "dist/em_kunmangaonline.zaku",
-      "sha256": "c6154ce834bb5f56fb5069a766109e68f834d5cc3b15ab6248278ed266803325",
-      "fileSize": 38363,
+      "sha256": "c71bddd138e0a6c3c072a94fe4da7bb4534aac100d187e2a4487225147c199cf",
+      "fileSize": 38659,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kunmangaonline/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -961,8 +1007,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmGourmetscans",
       "packageUrl": "dist/em_gourmetscans.zaku",
-      "sha256": "e9e1b57aad42151560384188d9f0275ad7bfc662277b080efbb1d70901df43d5",
-      "fileSize": 38362,
+      "sha256": "911f3441a241efc53d2817d9e3fa9a1fad34107ee6694869cc11b2d26abf45f9",
+      "fileSize": 38660,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/gourmetscans/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -984,8 +1030,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMadaradex",
       "packageUrl": "dist/em_madaradex.zaku",
-      "sha256": "dee8944e0a41224622456c40b767271d0534f71026d6bbd40360419a21adaa2b",
-      "fileSize": 38352,
+      "sha256": "e518eecce0d714c280a5d7cce15f487f5b3a19440434014c40207b3340cee39f",
+      "fileSize": 38649,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/madaradex/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1007,8 +1053,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmLilymanga",
       "packageUrl": "dist/em_lilymanga.zaku",
-      "sha256": "79c498b6aaf7359eb3d7c4b48585e856ab4ee87513d7eda2d830d2d9456ca1c0",
-      "fileSize": 38348,
+      "sha256": "2404d26bcae84f168f2b98c1e33f0ce759963cc1b8819e6c20560baf096b3981",
+      "fileSize": 38644,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lilymanga/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1030,57 +1076,11 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhuaplus",
       "packageUrl": "dist/em_manhuaplus.zaku",
-      "sha256": "11ec091c0eba9401961ac7b367c7fb2f716dcc1469483e31acbfdb3b0254d863",
-      "fileSize": 38355,
+      "sha256": "b701d88cee26445213b79bb748ca0d79dcf4e507c66f3f1da1a9538a52d34306",
+      "fileSize": 38651,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhuaplus/res/mipmap-xxxhdpi/ic_launcher.png",
-        "preferredShape": "squircle"
-      }
-    },
-    {
-      "id": "em_mangapandaonl",
-      "internalName": "Bot_EmMangapandaonl",
-      "name": "MangaPanda.onl",
-      "description": "MangaPanda.onl (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "apiVersion": 1,
-      "baseUrl": "https://mangapanda.onl",
-      "language": "en",
-      "categories": [
-        "Manga"
-      ],
-      "entryClass": "com.kizaku.extensions.bot.Bot_EmMangapandaonl",
-      "packageUrl": "dist/em_mangapandaonl.zaku",
-      "sha256": "6600ab613b9feda312d36a842f8ece9c2ce1fc8ade943a717b5dace4f496592a",
-      "fileSize": 38357,
-      "developerId": "mdzisan01898-art",
-      "iconMedia": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangapandaonl/res/mipmap-xxxhdpi/ic_launcher.png",
-        "preferredShape": "squircle"
-      }
-    },
-    {
-      "id": "em_mangareadersite",
-      "internalName": "Bot_EmMangareadersite",
-      "name": "MangaReader.site",
-      "description": "MangaReader.site (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "apiVersion": 1,
-      "baseUrl": "https://mangareader.site",
-      "language": "en",
-      "categories": [
-        "Manga"
-      ],
-      "entryClass": "com.kizaku.extensions.bot.Bot_EmMangareadersite",
-      "packageUrl": "dist/em_mangareadersite.zaku",
-      "sha256": "25cc05610d59619d6a83def8c8cabf25501bc9d8b6187ad9e46418895927d346",
-      "fileSize": 38359,
-      "developerId": "mdzisan01898-art",
-      "iconMedia": {
-        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangareadersite/res/mipmap-xxxhdpi/ic_launcher.png",
         "preferredShape": "squircle"
       }
     },
@@ -1099,8 +1099,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhuahot",
       "packageUrl": "dist/em_manhuahot.zaku",
-      "sha256": "ac9851afcb49b9e49a8817424152e81701a85200f0e96de30439084e03a99f36",
-      "fileSize": 38352,
+      "sha256": "b042dfbb438c425625224c57fe0113adc9005c30b853b46edb054a3ed793be4a",
+      "fileSize": 38648,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhuahot/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1122,8 +1122,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmBunmanga",
       "packageUrl": "dist/em_bunmanga.zaku",
-      "sha256": "8c1e8512143b7e5353871041ff421edaf4b6ae60c295251bdeca483f8c35911e",
-      "fileSize": 38348,
+      "sha256": "5f2694918fc239a58c376432d19ea214a3f87dcf8506b3d11a22a5f0e69c95f6",
+      "fileSize": 38646,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/bunmanga/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1145,8 +1145,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhuanext",
       "packageUrl": "dist/em_manhuanext.zaku",
-      "sha256": "0ae1c442e2af220f8c1a084e38175f053c605976e1c398ef55919f4465f963dc",
-      "fileSize": 38351,
+      "sha256": "fc7536b78a42fed3bf9194c640e95c07cf33ed4fd49a4f5d816a90bac7b83934",
+      "fileSize": 38647,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhuanext/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1168,8 +1168,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKunmangacouk",
       "packageUrl": "dist/em_kunmangacouk.zaku",
-      "sha256": "06b48103819ca766b0266cadb823c500d1e64e4d6b66d2dac99771f22c28533f",
-      "fileSize": 38360,
+      "sha256": "fec008be20732674ef6a8c428d22dc775b8868860bb4160370ad01eb38a0726e",
+      "fileSize": 38657,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/kunmangacouk/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1191,8 +1191,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangagg",
       "packageUrl": "dist/em_mangagg.zaku",
-      "sha256": "483492d6a41384ff08f238ba8ff62d279345e3b1552adba384cedc83aff8c46f",
-      "fileSize": 38349,
+      "sha256": "0026356339c7a07a42587f58c6f4704f2fb6fd2631f003a826f9185e5ed4c2d4",
+      "fileSize": 38644,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangagg/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1214,11 +1214,57 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhwafan",
       "packageUrl": "dist/em_manhwafan.zaku",
-      "sha256": "365171f34964acb6314947ef5a0dd7738bf55c5914056008b4e597338c21e62f",
-      "fileSize": 38358,
+      "sha256": "73b4157ab81372f997a63f5db094539d255565be013d7ed488d813d98037786b",
+      "fileSize": 38654,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhwafan/res/mipmap-xxxhdpi/ic_launcher.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_mangapandaonl",
+      "internalName": "Bot_EmMangapandaonl",
+      "name": "MangaPanda.onl",
+      "description": "MangaPanda.onl (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://mangapanda.onl",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmMangapandaonl",
+      "packageUrl": "dist/em_mangapandaonl.zaku",
+      "sha256": "da37b50cf2b71460ac215051447f9bf12c2ae8103de61fe51a401c887ea65545",
+      "fileSize": 38653,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangapandaonl/res/mipmap-xxxhdpi/ic_launcher.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_mangareadersite",
+      "internalName": "Bot_EmMangareadersite",
+      "name": "MangaReader.site",
+      "description": "MangaReader.site (Keiyoushi \u2022 THEMESIA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://mangareader.site",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmMangareadersite",
+      "packageUrl": "dist/em_mangareadersite.zaku",
+      "sha256": "188eb2cff10c2540fe93bf2f1ce0de2b8e232f676902d971fc7d0e3b90f933fe",
+      "fileSize": 38657,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangareadersite/res/mipmap-xxxhdpi/ic_launcher.png",
         "preferredShape": "squircle"
       }
     },
@@ -1237,8 +1283,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmGakamangas",
       "packageUrl": "dist/em_gakamangas.zaku",
-      "sha256": "e6ea78c581b3df979fcfd9ae4a0cc152a3c1c9868f90b52b5368d1fab81937ce",
-      "fileSize": 38355,
+      "sha256": "bed14a734099b55c6c49f86ff7c5e7390bf3b4a87aa374e170fe66c52b408ad1",
+      "fileSize": 38647,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/gakamangas/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1260,8 +1306,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmHarimangacouk",
       "packageUrl": "dist/em_harimangacouk.zaku",
-      "sha256": "97178a767ab2cfcfec29efc27d317bfd0ef9123909bd81ade00b7277083c65c4",
-      "fileSize": 38359,
+      "sha256": "a7a6adedd20508c5b47b9e0bcdbe22ad0bdf985e0128a52f64f728883d847fc5",
+      "fileSize": 38659,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/harimangacouk/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1283,8 +1329,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKokomangas",
       "packageUrl": "dist/em_kokomangas.zaku",
-      "sha256": "ca0c1f7b332c087e3e1d2ac8504a734841e575b1825e6eb09ddbe1a32a074379",
-      "fileSize": 38359,
+      "sha256": "4371712954b60b5c76e95327b8024f9628d40b4d5f3058ba095ea23f8298eb13",
+      "fileSize": 38653,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/wearehunger/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1306,8 +1352,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmManhwareads",
       "packageUrl": "dist/em_manhwareads.zaku",
-      "sha256": "e31f9b2a35af95eab247b4255867a9a124482357da89175d7faddf426f64edd9",
-      "fileSize": 38356,
+      "sha256": "ac9a43f68c53de1ae086245c4f7d352cf03dff8dc5336097ac4e700178394201",
+      "fileSize": 38653,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/manhwareads/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1329,8 +1375,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmGalaxydegenscans",
       "packageUrl": "dist/em_galaxydegenscans.zaku",
-      "sha256": "4da821579258c3fac73542393ca608b578283a2f0ee6ad093dfc9873e3c6e218",
-      "fileSize": 38365,
+      "sha256": "eeb6f3f3369c3d36e24d3eb75179aade86a16e21f3b7c27b58629bf27d821822",
+      "fileSize": 38661,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/galaxydegenscans/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1352,8 +1398,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmKsgroupscans",
       "packageUrl": "dist/em_ksgroupscans.zaku",
-      "sha256": "fb319fe1c73f145d192911b31215058e82f0820ac44c01699c52ad6b2608a9a2",
-      "fileSize": 38359,
+      "sha256": "5168d5c3c8bb153de9002f62c44d1b8338a313dcf3057e8e3c648b5f4a997e5a",
+      "fileSize": 38655,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/ksgroupscans/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1375,8 +1421,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangaeclipse",
       "packageUrl": "dist/em_mangaeclipse.zaku",
-      "sha256": "4deccee6c47996e67b071ba47787a622a64328398727b77b35eea2c8000e9855",
-      "fileSize": 38354,
+      "sha256": "6cc4c7be2081a267d4b6a5d5abb452a8bcdf4b59d5db18124f4effed1025d0c9",
+      "fileSize": 38650,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangaeclipse/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1398,11 +1444,34 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangasushi",
       "packageUrl": "dist/em_mangasushi.zaku",
-      "sha256": "a8c9e5f0dacce11f5ac259da13ac7ad0a549cc72f5e49537f4ce782f5829bf19",
-      "fileSize": 38347,
+      "sha256": "c9be7eb7133db99474ab3db93b258155a36c3865b5a8628c5ad92e5271e163b2",
+      "fileSize": 38641,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangasushi/res/mipmap-xxxhdpi/ic_launcher.png",
+        "preferredShape": "squircle"
+      }
+    },
+    {
+      "id": "em_lovesjanescans",
+      "internalName": "Bot_EmLovesjanescans",
+      "name": "Lovesjane Scans",
+      "description": "Lovesjane Scans (Keiyoushi \u2022 MADARA) live Manga provider \u2014 auto-verified by KizaKu Bot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "apiVersion": 1,
+      "baseUrl": "https://lovesjane.site",
+      "language": "en",
+      "categories": [
+        "Manga"
+      ],
+      "entryClass": "com.kizaku.extensions.bot.Bot_EmLovesjanescans",
+      "packageUrl": "dist/em_lovesjanescans.zaku",
+      "sha256": "65c59ba039c76f8971eeb7e0a7ece384817133dedf910b61005f0964f547248d",
+      "fileSize": 38609,
+      "developerId": "mdzisan01898-art",
+      "iconMedia": {
+        "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lovesjanescans/res/mipmap-xxxhdpi/ic_launcher.png",
         "preferredShape": "squircle"
       }
     },
@@ -1421,8 +1490,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmDecadencescans",
       "packageUrl": "dist/em_decadencescans.zaku",
-      "sha256": "66ffdcf3dac687a97e189598e62540304b1bb08c2031bec889cb32a4aab43e94",
-      "fileSize": 38363,
+      "sha256": "62fa515172ad919c39e6f885899e649c53d4b1ddcc3afeccc7efa48f975451f2",
+      "fileSize": 38658,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/decadencescans/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1444,8 +1513,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmHunlightcomics",
       "packageUrl": "dist/em_hunlightcomics.zaku",
-      "sha256": "aa282995d6123d83a05bed66c0ef9bf24cef464d607ccf06e445f90b05bb7e06",
-      "fileSize": 38361,
+      "sha256": "a209366a9cf813e81f185ecf40963824a7ef93b86d6b2ece231a577b18f0a9ca",
+      "fileSize": 38656,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/hunlightcomics/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1467,8 +1536,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmMangaowliounoriginal",
       "packageUrl": "dist/em_mangaowliounoriginal.zaku",
-      "sha256": "dadc8cf129af698abb971ea76610135aa1d81c8cd63247b0d11034217befd326",
-      "fileSize": 38368,
+      "sha256": "4df9b67cdc041000f31fb9f601e6b4a153b0def713e3eac27212a2b67000941d",
+      "fileSize": 38663,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/mangaowlio/res/mipmap-xxxhdpi/ic_launcher.png",
@@ -1490,8 +1559,8 @@
       ],
       "entryClass": "com.kizaku.extensions.bot.Bot_EmLhtranslation",
       "packageUrl": "dist/em_lhtranslation.zaku",
-      "sha256": "22e1d00c03d379717c86710a92a0c5ac10116ee53824925b2621be818a656dee",
-      "fileSize": 38355,
+      "sha256": "bd7c35d6f59d134258d05e4a2c91f8e1a473aa48ed1653556c46f837a541c075",
+      "fileSize": 38652,
       "developerId": "mdzisan01898-art",
       "iconMedia": {
         "imageUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/en/lhtranslation/res/mipmap-xxxhdpi/ic_launcher.png",
